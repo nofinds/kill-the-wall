@@ -21,6 +21,7 @@ payload:
   - '+.nintendo.net'
 
   # Sony
+  - '+.sony.com.hk'
   - '+.account.sony.com'
   - '+.sonyentertainmentnetwork.com'
 
