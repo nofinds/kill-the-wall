@@ -57,8 +57,6 @@ payload:
   - '+.aldimobile.com.au'
 
   # 消费品牌、文娱与出行
-  - '+.account.sony.com'
-  - '+.sonyentertainmentnetwork.com'
   - '+.tesla.com'
   - '+.marriott.com'
   - '+.arcteryx.com'
