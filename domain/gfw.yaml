@@ -76,6 +76,10 @@ payload:
   - '+.pypl.com'
   - '+.paypal-mktg.com'
 
+  # Kakao
+  - '+.kakaocdn.net'
+  - '+.kakao.com'
+
   # 网络检测与 IP 画像
   - '+.maxmind.com'
   - '+.browserleaks.com'
