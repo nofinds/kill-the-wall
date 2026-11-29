@@ -78,3 +78,6 @@ payload:
   # Kakao
   - '+.kakaocdn.net'
   - '+.kakao.com'
+
+  # Hurricane Electric
+  - '+.he.net'
