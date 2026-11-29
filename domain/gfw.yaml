@@ -20,6 +20,10 @@ payload:
   - '+.nintendo.com'
   - '+.nintendo.net'
 
+  # Sony
+  - '+.account.sony.com'
+  - '+.sonyentertainmentnetwork.com'
+
   # Battle.net
   - '+.battle.net'
 
@@ -56,11 +60,6 @@ payload:
   - '+.onetrust.com'
   - '+.cdn.cookielaw.org'
 
-  # Unknown
-  - '+.he.net'
-  - '+.split.io'
-  - '+.intercom.io'
-
   # WorkOS, Inc.
   - '+.workos.com'
   
@@ -79,69 +78,3 @@ payload:
   # Kakao
   - '+.kakaocdn.net'
   - '+.kakao.com'
-
-  # 网络检测与 IP 画像
-  - '+.maxmind.com'
-  - '+.browserleaks.com'
-  - '+.browserleaks.net'
-  - '+.browserleaks.org'
-  - '+.ip.sb'
-  - '+.ipapi.is'
-  - '+.ipcheck.ing'
-  - '+.ipwho.is'
-
-  # 开源、开发与网络设备
-  - '+.brew.sh'
-  - '+.brew-sh.net'
-  - '+.deepwiki.com'
-  - '+.debian.org'
-  - '+.raspberrypi.com'
-  - '+.sublimetext.com'
-  - '+.mikrotik.com'
-
-  # 企业协作与办公 SaaS
-  - '+.monday.com'
-  - '+.imanageshare-eu.com'
-
-  # 金融、保险与投研
-  - '+.blpprofessional.com'
-  - '+.fidelity.com'
-  - '+.aia.com'
-  - '+.aia.com.hk'
-  - '+.hsbc.com.hk'
-  - '+.hsbc.com.sg'
-  - '+.zacks.com'
-  - '+.prospectusdocs.com'
-
-  # 国际媒体与门户
-  - '+.bbc'
-  - '+.bbc.co.uk'
-  - '+.bbc.com'
-  - '+.cnn.com'
-  - '+.cnn.io'
-  - '+.yahoo.com'
-  - '+.asahi.com'
-
-  # 通信、漫游与代理
-  - '+.starlink.com'
-  - '+.giffgaff.com'
-  - '+.clubsim.com.hk'
-  - '+.saily.com'
-  - '+.airalo.com'
-  - '+.clash.md'
-  - '+.kuromis.com'
-  - '+.aldimobile.com.au'
-
-  # 消费品牌、文娱与出行
-  - '+.account.sony.com'
-  - '+.sonyentertainmentnetwork.com'
-  - '+.tesla.com'
-  - '+.marriott.com'
-  - '+.arcteryx.com'
-
-  # 建筑、学术与标准
-  - '+.detail.de'
-  - '+.pitsou.com'
-  - '+.warchitect.me'
-  - '+.iso.org'
-  - '+.cambridgeenglish.org'
