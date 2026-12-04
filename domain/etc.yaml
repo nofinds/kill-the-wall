@@ -1,4 +1,7 @@
 payload:
+  # 租房
+  - '+.28hse.com'
+  
   # 网络检测与 IP 画像
   - '+.maxmind.com'
   - '+.browserleaks.com'
