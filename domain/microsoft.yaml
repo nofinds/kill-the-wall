@@ -18,3 +18,5 @@ payload:
   - '+.account.microsoft.com'
 #  - '+.microsoftpersonalcontent.com'
   - '+.skype.com'
+  - '+.onecdn.static.microsoft'
+  - '+.office.net'
