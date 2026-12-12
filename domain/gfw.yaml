@@ -1,4 +1,10 @@
 payload:
+  # Charles Schwab
+  - '+.schwab.com'
+  - '+.schwabcdn.com'
+  - 'charlesschwab.data.adobedc.net'
+  - 'schwab.demdex.net'
+  
   # Meta
   - '+.wa.me'
   - '+.wl.co'
