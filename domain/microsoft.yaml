@@ -20,3 +20,4 @@ payload:
   - '+.skype.com'
   - 'res.public.onecdn.static.microsoft'
   - '+.office.net'
+  - 'graph.microsoft.com'
