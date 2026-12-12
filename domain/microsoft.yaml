@@ -25,3 +25,4 @@ payload:
   - 'uhf.microsoft.com'
   - 'fpt.microsoft.com'
   - '+.account.microsoft.com'
+  - '+.admin.microsoft.com'
