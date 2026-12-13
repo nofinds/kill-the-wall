@@ -112,10 +112,7 @@ payload:
 
   # Apple
   - '+.apple-dns.cn'
-  - '+.apple-dns.net'
   - '+.icloud.com.cn'
-  - '+.aaplimg.com'
-  - '+.mzstatic.com'
   - '+.icloud-content.com.cn'
 
   # 特斯拉
