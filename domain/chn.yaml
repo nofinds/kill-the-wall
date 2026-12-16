@@ -4,14 +4,9 @@ payload:
   
   # 微软
   - '+.delivery.mp.microsoft.com'
-  - '+.teams.microsoft.com'
-  - '+.communication.microsoft.com'
+  - '+.windowsupdate.com'
   - '+.manage.microsoft.com'
   - '+.dm.microsoft.com'
-  - '+.events.data.microsoft.com'
-  - '+.attest.azure.net'
-  - '+.graph.microsoft.com'
-  - '+.windowsupdate.com'
   - '+.azure.cn'
   - '+.microsoftonline.cn'
   
