@@ -11,6 +11,7 @@ payload:
   - '+.microsoftonline.cn'
   
   # 腾讯
+  - '+.doh.pub'
   - '+.qq.com'
   - '+.qq.com.cn'
   - '+.qpic.cn'
@@ -38,6 +39,7 @@ payload:
   - '+.alipayobjects.com'
   - '+.alibabausercontent.com'
   - '+.alicdn.com'
+  - '+.alidns.com'
   - '+.aliyun.com'
   - '+.aliyuncs.com'
   - '+.alikunlun.com'
