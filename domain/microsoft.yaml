@@ -10,6 +10,7 @@ payload:
   - '+.licdn.com'
 
   # PROXY
+  - '+.sfx.ms'
   - '+.live.com'
   - '+.cloud.microsoft'
   - '+.bing.com'
