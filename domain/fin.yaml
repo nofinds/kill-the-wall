@@ -24,3 +24,9 @@ payload:
 
   # 兴业银行 (CIB)
   - '+.cib.com.cn'
+
+  # 中国太平
+  - '+.cntaiping.com'
+
+  # 友邦中国
+  - '+.aia.com.cn'
