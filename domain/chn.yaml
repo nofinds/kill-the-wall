@@ -44,6 +44,7 @@ payload:
   - '+.aliyuncs.com'
   - '+.alikunlun.com'
   - '+.alikunlun.net'
+  - '+.aliyuncsslb.com'
   - '+.kunlunca.com'
   - '+.alibabadns.com'
   - '+.autonavi.com'
@@ -98,6 +99,7 @@ payload:
 
   # 金山
   - '+.ksyuncdn.com'
+  - '+.ksyunv5.com'
   - '+.ks-cdn.com'
 
   # 网宿科技
