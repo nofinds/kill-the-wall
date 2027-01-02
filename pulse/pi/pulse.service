@@ -1,0 +1,11 @@
+[Unit]
+Description=Check mihomo HKG strategy group status
+After=mihomo.service
+Wants=mihomo.service
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/pulse/config.env
+ExecStart=/usr/bin/python3 /usr/local/sbin/pulse.py
+User=root
+Nice=10
