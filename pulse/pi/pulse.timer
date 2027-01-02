@@ -1,0 +1,11 @@
+[Unit]
+Description=Check mihomo HKG strategy group every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=5s
+Persistent=false
+Unit=pulse.service
+
+[Install]
+WantedBy=timers.target
